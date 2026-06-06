@@ -1,0 +1,36 @@
+## .NET gitignore
+obj/
+bin/
+*.user
+.vs/
+.vscode/
+*.suo
+*.userosscache
+*.sln.docstates
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Upload directory (runtime-generated)
+Uploads/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+*.nuspec

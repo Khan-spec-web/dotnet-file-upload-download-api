@@ -1,0 +1,6 @@
+@FileUploadDownloadApi_HostAddress = http://localhost:5231
+
+GET {{FileUploadDownloadApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
