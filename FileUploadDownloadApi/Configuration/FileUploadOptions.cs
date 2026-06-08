@@ -20,18 +20,11 @@ public class FileUploadOptions
     public long MaxFileSizeBytes { get; set; } = 10 * 1024 * 1024; // 10 MB
 
     /// <summary>
-    /// Comma-separated list of allowed MIME types.
-    /// Leave empty to allow all types (not recommended for production).
+    /// Allowed MIME types. Configured exclusively via appsettings.json.
+    /// Default is empty — the .NET configuration binder appends to non-empty
+    /// defaults rather than replacing them, so in-code defaults would duplicate
+    /// every entry from appsettings.json. appsettings.json is the single source
+    /// of truth for this list.
     /// </summary>
-    public string[] AllowedMimeTypes { get; set; } =
-    [
-        "image/jpeg",
-        "image/png",
-        "image/gif",
-        "image/webp",
-        "application/pdf",
-        "text/plain",
-        "application/zip",
-        "application/octet-stream"
-    ];
+    public string[] AllowedMimeTypes { get; set; } = []; // config is authoritative
 }
